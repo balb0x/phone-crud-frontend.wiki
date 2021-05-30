@@ -2,5 +2,6 @@
 
 Follow the links for the topic information
 
-- [Brand resource](Brand Resource)
+- [[Brand resource|Brand Resource]]
+
 - [Phone resource]()
