@@ -8,12 +8,12 @@ Here is how this Data Provider maps react-admin calls to API calls:
 
 | Method           | Usage                                           | Parameters format                                       |
 |------------------|-------------------------------------------------|---------------------------------------------------------|
-| getList          | Search for resources                            | ?page={int}&row={int}                                   |
-| getOne           | Read a single resource, by id                   | ?id={str}                                               |
-| getMany          | Read a list of resource, by ids                 | ?ids={str},{str},...                                    |
-| getManyReference | Read a list of resources related to another one | ?id={str}                                               |
-| create           | Create a single resource                        | { data: {Object} }                                      |
-| update           | Update a single resource                        | { id: {mixed}, data: {Object}, previousData: {Object} } |
-| updateMany       | Update multiple resources                       | { ids: {mixed[]}, data: {Object} }                      |
-| delete           | Delete a single resource                        | ?id={str}                                               |
-| deleteMany       | Delete multiple resources                       | ?ids={str},{str},...                                    |
+| `getList`          | Search for resources                            | ?page={int}&row={int}                                   |
+| `getOne`           | Read a single resource, by id                   | ?id={str}                                               |
+| `getMany`          | Read a list of resource, by ids                 | ?ids={str},{str},...                                    |
+| `getManyReference` | Read a list of resources related to another one | ?id={str}                                               |
+| `create`           | Create a single resource                        | { data: {Object} }                                      |
+| `update`           | Update a single resource                        | { id: {mixed}, data: {Object}, previousData: {Object} } |
+| `updateMany`       | Update multiple resources                       | { ids: {mixed[]}, data: {Object} }                      |
+| `delete`           | Delete a single resource                        | ?id={str}                                               |
+| `deleteMany`       | Delete multiple resources                       | ?ids={str},{str},...                                    |
