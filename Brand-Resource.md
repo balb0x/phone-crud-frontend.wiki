@@ -1,5 +1,3 @@
-# Brand Resource
-
 This resource references a phone brand's information. This resource is only available to users with admin privileges.
 
 The properties of the brand model are:
