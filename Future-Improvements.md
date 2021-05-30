@@ -2,3 +2,4 @@ This project is in a early development stage, it has lots of features to be adde
 
 - Add sorting capabilities to the resources
 - Add statistics tiles on the dashboard view
+- Add Unit Tests
